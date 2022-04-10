@@ -13,6 +13,7 @@ Before we continue, I have to explain what exactly is MMD. <p>
 ![MMD_GUI_screenshot](https://user-images.githubusercontent.com/22040708/162642309-ef2e8b4d-448e-49fc-a4fd-775e275707db.png)
 
 MMD stands for MikuMikuDance. It was a free program designed to let Japanese cartoon style girls perform dancing and posing. The first version was out in 2008, 14 years ago. Over the years it got lots of improvement and features, even formed its own culture. Many Japanese are obsessed with making great looking model with this program. So it generated many nice looking models. You can search MMD in deviantart.com, and you will find lots of them. <p>
+![mmd2](https://user-images.githubusercontent.com/22040708/162643009-870ef162-3937-4ef8-8970-12d5306c6d2c.png)
 
 Japanese people are strange. They crafted beautiful MMD models with emotions, dances, poses and clothing. Then they posted the models online and telling everyone, "This is my baby. You can download it, but you are not allowed to share it." Yet, Internet is all about sharing. Therefore, later when more and more people share their purchased MMD models online, some even modified them into nude models, the MMD composers started to be angry of those issues. Honestly I understand their frustrations. However, I feel like the MMD makers were like living in their own bubbles.
 
