@@ -39,33 +39,34 @@ Everything seemed gradually quiet down after 6 months. The programmer had a plan
 * Use HDRP for better realistic texture.
 * Use Magica Cloth and Dynamic Bone for better soft body representation and fix the penetration problem.
 * Use better lighting from Unity and shading effect.
-So he started an ambitious new project, which was the DesktopMMD3 that we all see today. The core content of the program grew from 180mb to 430mb. Even today, I still don't know how he combined the regular MMD4Mechanim textures with HDRP textures and made them work at the same time. He just did it, no doubt with lots of effort. And the finished product, which includes a girl called "Miss Fish", perfectly demonstrates how you make a desktop mascot comes alive with latest anti-penetration technologies.
+
+So he started an ambitious new project, which was the DesktopMMD3 that we all see today. The core content of the program grew from 180mb to 430mb. Even today, I still don't know how he combined the regular MMD4Mechanim textures with HDRP textures and made them work at the same time. He just did it, no doubt with lots of effort. And the finished product, which includes a girl called "Miss Fish", perfectly demonstrates how you make a desktop mascot comes alive with latest anti-penetration technologies.<p>
 ![miss fish](https://user-images.githubusercontent.com/22040708/162648314-4ab90240-2881-40e5-b22f-12b153315a91.jpg)
 
-Therefore, I guess when he presented the new MMD3 to the world, he was expecting quite a different public opinion.
+Therefore, I guess when he presented the new MMD3 to the world, he was expecting quite a different public opinion.<br>
 People, who got the coupon code and spent extra $0.99 to get the MMD2, started to berate him, calling him a "money grabber".
-Even though the visual results of models were clearly different, because the controlling interface was almost the same, those people regarded MMD2 and MMD3 were the same product. So once again, they asked the programmer for coupon code, and want the MMD2 upgraded to MMD3, for free.
-The programmer replied, "They use very different formats. So I don't think this upgrade is possible."
-As you can guess, the reply further enraged those people. Sadly, those people, who are supposed to be on his side, turned on him. I have read lots of negative reviews to see how bad the situation was for the programmer.
-Those people took advantage of the programmer's fault once and forced him to give out thousands of coupon codes. They wanted to do it again. They didn't really care about what the programmer said, or the vastly different appearance between MMD2 and MMD3. They just wanted their share of blood. For $3.99, they showed me the worst of human greed. It was not about copyright infringement. It was about once a vampire sucked your blood, he always wants to do it again.
+Even though the visual results of models were clearly different, because the controlling interface was almost the same, those people regarded MMD2 and MMD3 were the same product. So once again, they asked the programmer for coupon code, and want the MMD2 upgraded to MMD3, for free.<p>
+The programmer replied, "They use very different formats. So I don't think this upgrade is possible."<p>
+As you can guess, the reply further enraged those people. Sadly, those people, who are supposed to be on his side, turned on him. I have read lots of negative reviews to see how bad the situation was for the programmer.<br>
+Those people took advantage of the programmer's fault once and forced him to give out thousands of coupon codes. They wanted to do it again. They didn't really care about what the programmer said, or the vastly different appearance between MMD2 and MMD3. They just wanted their share of blood. For $3.99, they showed me the worst of human greed. It was not about copyright infringement. It was about once a vampire sucked your blood, he always wants to do it again.<p>
 ![LegendVampires](https://user-images.githubusercontent.com/22040708/162648406-da7cb49c-7032-47ef-89b8-7b91f63c6209.jpg)
+<br>
+So guess what happened next ? The programmer disappeared. The last update of DesktopMMD3 content was on Jan 26th, 2021.<p>
 
-So guess what happened next ? The programmer disappeared. The last update of DesktopMMD3 content was on Jan 26th, 2021.
-
-One year later, as a junior programmer, I wanted to make my own desktop mascot program, until I met DesktopMMD3.
-Very quickly I knew there was no point in making the desktop pet program. There was already one that's way better than what I had planned.
-Then very quickly I noticed the reviews and discussion section were full of toxic posts.
-A little search in Chinese website, I found out the whole story, as you are reading now.
-That was a moment I was not proud to be a Chinese.
+One year later, as a junior programmer, I wanted to make my own desktop mascot program, until I met DesktopMMD3.<br>
+Very quickly I knew there was no point in making the desktop pet program. There was already one that's way better than what I had planned.<br>
+Then very quickly I noticed the reviews and discussion section were full of toxic posts.<br>
+A little search in Chinese website, I found out the whole story, as you are reading now.<p>
+That was a moment I was not proud to be a Chinese.<p>
 I admit that the bad things happened to the programmer was partly his own fault, but I didn't expect my own people would have done things like that, to one of our own.<p>
 ![united](https://user-images.githubusercontent.com/22040708/162648594-d6fc3561-b2c8-4bde-855c-44c373baa5ca.jpg)
 
-Aren't we supposed to band together in difficult times? Aren't we supposed to be more forgiving and considerate than the greedy capitalists? What a circus I had seen thorough the whole process!!
+Aren't we supposed to band together in difficult times? Aren't we supposed to be more forgiving and considerate than the greedy capitalists? What a circus I had seen thorough the whole process!!<br>
 Of course I know those are just a small number of people who did this, yet even today, some Chinese still come and give out bad reviews to MMD3, quoting "money grabber". SHAME ON THEM !! I use my worst language against those guys. They lost their own souls for a mere $3.99 !<p>
 ![sigh](https://user-images.githubusercontent.com/22040708/162648652-bb32d084-c3e8-4e93-a86b-25b11beec167.jpg)
 
 
-So here I am, knowing the programmer was long gone, and still want to right some wrongs. My effort has borne some fruits. Now I finally know how to control MMD3 in some limited ways. I want to make a MMD3_Helper so we can extend the MMD3 with some extra useful features.
-If only the programmer were still here, he would have improved MMD3 to an amazing level. I wouldn't even have a chance to do all this.
+So here I am, knowing the programmer was long gone, and still want to right some wrongs. My effort has borne some fruits. Now I finally know how to control MMD3 in some limited ways. I want to make a MMD3_Helper so we can extend the MMD3 with some extra useful features.<br>
+If only the programmer were still here, he would have improved MMD3 to an amazing level. I wouldn't even have a chance to do all this.<br>
 Well, what can you say? As Trump once said, "This is life." (Sarcasm, in case you didn't notice)
 
