@@ -1,3 +1,5 @@
+# Why I want to write a helper for MMD3?
+
 ![header](https://user-images.githubusercontent.com/22040708/162642193-37d92c28-320a-4337-aa8f-a936d485a22a.jpg)
 
 [DesktopMMD3](https://store.steampowered.com/app/1480480/DesktopMMD3Miss_Fish/) is actually quite an awesome program, but what's the motive for me to write a helper for it? I want to spend some time to tell you a sad story.
