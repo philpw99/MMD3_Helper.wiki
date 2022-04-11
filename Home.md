@@ -1,4 +1,4 @@
-# Why I want to write a helper for MMD3?
+# The Sad Story of DesktopMMD3
 
 ![header](https://user-images.githubusercontent.com/22040708/162642193-37d92c28-320a-4337-aa8f-a936d485a22a.jpg)
 
