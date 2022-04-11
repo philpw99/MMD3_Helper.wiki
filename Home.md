@@ -2,7 +2,9 @@
 
 ![header](https://user-images.githubusercontent.com/22040708/162642193-37d92c28-320a-4337-aa8f-a936d485a22a.jpg)
 
-[DesktopMMD3](https://store.steampowered.com/app/1480480/DesktopMMD3Miss_Fish/) is actually quite an awesome program, but what's the motive for me to write a helper for it? I want to spend some time to tell you a sad story.
+[DesktopMMD3](https://store.steampowered.com/app/1480480/DesktopMMD3Miss_Fish/) is actually quite an awesome program, but why the programmer was gone, and what's the motive for me to write a helper for it? This is a sad story that explains everything.<p>
+
+You can call me bias in the writing. I don't really care. <p>
 
 The author of DesktopMMD3 is the owner of xdesktop.com. If you check the domain info, you will see that the domain was first registered in 2003. It's an one-man-operation. So you can be sure that he had been working as a programmer since 2003, almost 19 years ago. There is no doubt that he is an expert in desktop programming. Just download a program from xdesktop.com and you will see. His programming level is way way above me.
 
